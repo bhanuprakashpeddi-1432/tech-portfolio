@@ -9,6 +9,7 @@ export function Projects() {
   const openerRef = useRef<HTMLButtonElement | null>(null);
   const featured = PROJECTS.find((p) => p.featured)!;
   const rest = PROJECTS.filter((p) => !p.featured);
+  const [expanded, setExpanded] = useState(false);
 
   const openProject = (project: Project, opener: HTMLButtonElement) => {
     openerRef.current = opener;
@@ -19,16 +20,30 @@ export function Projects() {
     <Section id="projects" label="Projects" title="Featured Work">
       <FeaturedCard project={featured} onOpen={(opener) => openProject(featured, opener)} />
 
-      <div className="mt-8 grid md:grid-cols-2 xl:grid-cols-3 gap-6 auto-rows-[300px]">
-        {rest.map((p, i) => (
+      <div
+        id="project-grid"
+        className="mt-8 grid md:grid-cols-2 xl:grid-cols-3 gap-6 auto-rows-[minmax(300px,auto)]"
+      >
+        {(expanded ? rest : rest.slice(0, 9)).map((p, i) => (
           <ProjectCard
             key={p.title}
             project={p}
-            delay={i * 0.07}
+            delay={(i % 3) * 0.07}
             onOpen={(opener) => openProject(p, opener)}
           />
         ))}
       </div>
+
+      {rest.length > 9 && (
+        <button
+          aria-controls="project-grid"
+          aria-expanded={expanded}
+          className="mx-auto mt-8 block rounded-xl border border-border glass px-5 py-3 text-sm hover:text-[#D4A359]"
+          onClick={() => setExpanded(!expanded)}
+        >
+          {expanded ? "Show fewer projects" : `Show all ${PROJECTS.length} repositories`}
+        </button>
+      )}
 
       <AnimatePresence>
         {open && (
@@ -109,7 +124,7 @@ function FeaturedCard({
               <div className="absolute inset-0 grid place-items-center">
                 <div className="font-mono text-xs space-y-2 p-6 text-left text-muted-foreground">
                   <div>
-                    <span className="text-[#D4A359]">const</span> grievance = {`{`}
+                    <span className="text-[#D4A359]">const</span> task = {`{`}
                   </div>
                   <div className="pl-4">
                     <span className="text-[#E05A47]">status</span>:{" "}

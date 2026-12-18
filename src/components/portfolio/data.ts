@@ -82,10 +82,10 @@ export const PROJECTS: Project[] = [
   {
     title: "Portfolio Website",
     description:
-      "Modern, responsive portfolio website built with React and animated using Framer Motion and AnimeJS.",
-    tags: ["React", "Framer Motion", "AnimeJS", "CSS3", "EmailJS", "SEO"],
-    github: "https://github.com/bhanuprakashpeddi-1432/portfolio",
-    live: "https://bhanuprakashpeddi.tech",
+      "My portfolio brings together projects, skills, certifications, and contact information.",
+    tags: ["React", "TypeScript", "TanStack Start", "Framer Motion", "Tailwind CSS"],
+    github: "https://github.com/bhanuprakashpeddi-1432/tech-portfolio",
+    live: "https://www.bhanuprakashpeddi.dev/",
   },
   {
     title: "Smart Inventory Management System",
@@ -107,7 +107,7 @@ export const PROJECTS: Project[] = [
       "Polished SaaS landing page with animations, modern sections, and responsive design.",
     tags: ["React", "Next.js", "Framer Motion", "CSS3"],
     github: "https://github.com/bhanuprakashpeddi-1432/SaaS_landing_page",
-    live: "https://saa-s-landing-page-tan.vercel.app/",
+    live: "https://saas-landing-page-gamma-virid.vercel.app",
   },
   {
     title: "WebRTC Real-Time Object Detection",
@@ -122,12 +122,204 @@ export const PROJECTS: Project[] = [
       "Pixel-perfect clone of the Udyam registration flow with multi-step form validation and Postgres persistence.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL", "Python"],
     github: "https://github.com/bhanuprakashpeddi-1432/UdhyamRegistration_Clone",
+    live: "https://udhyam-registration-clone.vercel.app",
   },
   {
-    title: "Expense Tracker",
-    description: "Lightweight expense tracking app with categorized spending and quick entry.",
-    tags: ["JavaScript", "Node.js"],
-    github: "https://github.com/bhanuprakashpeddi-1432/Expense-Tracker",
+    title: "AgentSync",
+    description:
+      "Archive AI agent conversations and checkpoints, remove sensitive data, and transfer sessions between environments.",
+    tags: ["TypeScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AgentSync",
+  },
+  {
+    title: "RescueAI",
+    description:
+      "Coordinate disaster response and track resources through a real-time dashboard for emergency teams.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/RescueAI",
+  },
+  {
+    title: "Serverless AWS E-Commerce",
+    description: "Deploy an online store with AWS SAM templates and DynamoDB tables.",
+    tags: ["JavaScript", "AWS SAM", "DynamoDB"],
+    github: "https://github.com/bhanuprakashpeddi-1432/serverless-AWS-Ecommerce",
+  },
+  {
+    title: "AI Document Search",
+    description:
+      "Ask questions about documents and retrieve relevant passages with this HackRX project.",
+    tags: ["Python", "HackRX"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AI_Document_Search",
+  },
+  {
+    title: "Room Booking API",
+    description: "Manage meeting room reservations and handle simultaneous booking requests.",
+    tags: ["TypeScript", "GraphQL", "Prisma", "PostgreSQL"],
+    github: "https://github.com/bhanuprakashpeddi-1432/BookingID_GraphiQL",
+  },
+  {
+    title: "ConferenceHub",
+    description:
+      "Authors submit papers and track reviews while organizers assign reviewers and schedule sessions.",
+    tags: ["JavaScript", "React", "Express", "SQLite"],
+    github: "https://github.com/bhanuprakashpeddi-1432/conference-paper-portal",
+  },
+  {
+    title: "Gmail to Google Sheets",
+    description:
+      "Log unread Gmail messages in a spreadsheet, convert HTML to text, and skip duplicate entries.",
+    tags: ["Python", "OAuth 2.0", "Google Sheets"],
+    github: "https://github.com/bhanuprakashpeddi-1432/GmailsToSheets",
+  },
+  {
+    title: "ResumeBano",
+    description:
+      "Match résumés to job requirements and explain how each candidate’s skills fit the role.",
+    tags: ["Java", "Spring Boot"],
+    github: "https://github.com/bhanuprakashpeddi-1432/ResumeBano",
+  },
+  {
+    title: "HR & IT Helpdesk Agent",
+    description:
+      "Answer questions about leave and account access and create mock support tickets for fictional employees.",
+    tags: ["Python"],
+    github: "https://github.com/bhanuprakashpeddi-1432/HR-IT-HelpDesk-Agent",
+  },
+  {
+    title: "Minimi Agent",
+    description:
+      "Track changes in conversational memory over time and check research findings against web sources.",
+    tags: ["TypeScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/minimi_agent",
+  },
+  {
+    title: "AI Code Assistant",
+    description:
+      "Explain code, find bugs, translate between programming languages, and suggest optimizations.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AI_Assistant",
+  },
+  {
+    title: "Election Assistant",
+    description:
+      "Help voters in India navigate registration and election questions with a Gemini-powered assistant.",
+    tags: ["JavaScript", "React", "Node.js", "Gemini"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AI_Assistant-for-Election",
+  },
+  {
+    title: "Airtable Form Builder",
+    description:
+      "Build forms with conditional fields and sync responses with Airtable through webhooks.",
+    tags: ["JavaScript", "MERN", "OAuth", "Airtable"],
+    github: "https://github.com/bhanuprakashpeddi-1432/bustbrainlabs_assignment",
+  },
+  {
+    title: "Library Management System",
+    description: "A library management application with a React interface and a NestJS backend.",
+    tags: ["TypeScript", "React", "NestJS", "PostgreSQL"],
+    github: "https://github.com/bhanuprakashpeddi-1432/ONI_assignment",
+  },
+  {
+    title: "Roxiler Store Ratings",
+    description:
+      "Customers rate stores from one to five stars. Owners view analytics and administrators manage the platform.",
+    tags: ["JavaScript", "React", "Express", "PostgreSQL"],
+    github: "https://github.com/bhanuprakashpeddi-1432/roxiler_challenge",
+  },
+  {
+    title: "Trams User Service",
+    description:
+      "Manage user identities for a microservices backend with Spring Boot and PostgreSQL.",
+    tags: ["Java", "Spring Boot", "PostgreSQL"],
+    github: "https://github.com/bhanuprakashpeddi-1432/Trams-assignment",
+  },
+  {
+    title: "Sweety",
+    description: "A blood glucose tracker built for the Kenpath challenge.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/Sweety-Blood-Glucose-Tracker-",
+  },
+  {
+    title: "Work Together",
+    description: "A shared workspace for teams to collaborate in real time.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/Work-Together",
+  },
+  {
+    title: "FemFlare",
+    description: "An event management system built in Java.",
+    tags: ["Java"],
+    github: "https://github.com/bhanuprakashpeddi-1432/femflare",
+  },
+  {
+    title: "AWS Step Functions",
+    description: "Build, test, and deploy state machines from VS Code using Workflow Studio.",
+    tags: ["AWS", "Step Functions"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AWS-stepfunctions",
+  },
+  {
+    title: "Product Ratings & Reviews",
+    description:
+      "A full-stack product review system with a React frontend for ratings and feedback.",
+    tags: ["JavaScript", "React"],
+    github: "https://github.com/bhanuprakashpeddi-1432/ratings_and_review_system",
+  },
+  {
+    title: "Justadmin Dashboard",
+    description:
+      "A recreation of the Justadmin financial dashboard for the Acorn Globus assignment.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/AcronGlobus-Assignment",
+  },
+  {
+    title: "Pulse",
+    description: "A React frontend built with Vite and animated with Framer Motion.",
+    tags: ["JavaScript", "React", "Vite", "Framer Motion"],
+    github: "https://github.com/bhanuprakashpeddi-1432/Pulse_",
+    live: "https://pulse-snowy-nine.vercel.app/",
+  },
+  {
+    title: "Inventory Management Frontend",
+    description: "A standalone JavaScript frontend for the inventory management system.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/InventoryManagementSystem_Frontend",
+  },
+  {
+    title: "DRT Log Monitoring",
+    description: "A JavaScript project for monitoring DRT logs.",
+    tags: ["JavaScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/DRT-Log-Monitoring",
+  },
+  {
+    title: "PlacementIQ",
+    description: "A TypeScript project currently in development.",
+    tags: ["TypeScript"],
+    github: "https://github.com/bhanuprakashpeddi-1432/PlacementIQ",
+  },
+  {
+    title: "Postman Challenge",
+    description: "Documentation and resources for participants in the Postman Challenge.",
+    tags: ["Postman"],
+    github: "https://github.com/bhanuprakashpeddi-1432/Postman-Challenge",
+    live: "https://gssoc24.github.io/Postman-Challenge/",
+  },
+  {
+    title: "NeetCode Submissions",
+    description: "My Java solutions to NeetCode problems.",
+    tags: ["Java", "Algorithms"],
+    github: "https://github.com/bhanuprakashpeddi-1432/neetcode-submissions",
+  },
+  {
+    title: "Practice Codes",
+    description: "Java practice exercises and programming examples.",
+    tags: ["Java"],
+    github: "https://github.com/bhanuprakashpeddi-1432/PracticeCodes",
+  },
+  {
+    title: "GitHub Profile",
+    description: "The README displayed on my GitHub profile.",
+    tags: ["Markdown"],
+    github: "https://github.com/bhanuprakashpeddi-1432/bhanuprakashpeddi-1432",
   },
 ];
 

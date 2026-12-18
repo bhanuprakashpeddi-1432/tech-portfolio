@@ -22,7 +22,7 @@ const REPLIES: { match: RegExp; reply: string }[] = [
   {
     match: /project|work/i,
     reply:
-      "Featured: Grievance Management System (MERN + Socket.io). Also: Inventory dashboard, Course management, SaaS landing, WebRTC object detection, and more — scroll up to the Projects section!",
+      "Bhanu’s featured project is Collaborative Task Manager, built with React and Spring Boot. Visit Projects to explore all his public GitHub repositories.",
   },
   {
     match: /contact|email|reach|hire/i,
